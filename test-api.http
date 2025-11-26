@@ -1,0 +1,29 @@
+### Create category - Giày Thể Thao
+POST http://localhost:8080/api/v1/categories
+Content-Type: application/json
+
+{
+    "name": "Giày Thể Thao"
+}
+
+### Create category - Giày Cao Gót
+POST http://localhost:8080/api/v1/categories
+Content-Type: application/json
+
+{
+    "name": "Giày Cao Gót"
+}
+
+### Get all categories
+GET http://localhost:8080/api/v1/categories
+
+### Update category (PUT)
+### Update category (PUT)
+PUT http://localhost:8080/api/v1/categories/1
+Content-Type: application/json
+
+{
+  "name": "Giay The Thao - Updated"
+}
+
+
